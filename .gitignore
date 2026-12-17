@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Data & Outputs (giữ lại .gitkeep để giữ khung thư mục trên GitHub)
+data/*
+!data/.gitkeep
+
+outputs/*
+!outputs/.gitkeep
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+
